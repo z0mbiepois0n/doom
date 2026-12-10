@@ -1,6 +1,6 @@
 """
 Final Project: Python not DOOM
-Author: [Your Name]
+Author: Marlowe Mauer
 
 Code Attribution:
 Core 3D raycasting engine, sprite projection, and BFS pathfinding adapted from
