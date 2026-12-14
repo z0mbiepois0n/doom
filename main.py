@@ -1,6 +1,13 @@
 """
 Final Project: Python not DOOM
 Author: Marlowe Mauer
+Reflection Questions:
+1. How did you choose the goal of your program?
+- I choose this through Lucus. I saw him following the video and thought it was really cool so I started doing it too. I was mostly through with it so I decided to have it be my final since I was already working on it.
+2. What part of this project challenged you the most? How did you work through that challenge?
+- There were so many parts I struggled with. One of the most recent one was that I made it so when you press 'E' you will do a quick melee attack. However, I had it so the ammo counter went away when you had the melee weapon out, and since the way the quick melee was made it basically just equips the melee weapon so the ammo counter went away. I did not like that. I did figure it out but I mostly just brute forced it. At one point I thought I found a fix but it made it so when melee was equipped the ammo counter was there. You can see how I figured it out in the single fire event at line 69 in the player file.
+3. If you had 10 more hours to improve or expand your program, what would you change? Why?
+- Theres a few main things I'd change and I do plan on implimenting these regardless if I turned it in already or not, add Alicia's custom bat sprite (I have the code written for it but not in this version. yet.) I would also finish the pacifist mode so all the photos of my cat are in. Unfortunately, that one is more up to if my cat poses the way I want him to rather than just sleep all day.
 
 Code Attribution:
 Core 3D raycasting engine, sprite projection, and BFS pathfinding adapted from
