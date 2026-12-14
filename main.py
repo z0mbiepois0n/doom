@@ -43,7 +43,7 @@ class Game:
         pg.init()
         pg.mouse.set_visible(False)
         # Set the game window size.
-        self.screen = pg.display.set_mode(RES)
+        self.screen = pg.display.set_mode(RES, pg.FULLSCREEN | pg.SCALED)
         # Use this clock to keep the frame rate steady.
         self.clock = pg.time.Clock()
         self.delta_time = 1

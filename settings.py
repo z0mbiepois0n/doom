@@ -1,8 +1,12 @@
 import math
+import pygame as pg
 
 
 # Window, screen, ray, and timing settings used throughout the game.
-RES = WIDTH, HEIGHT = 1600, 900
+pg.init()
+info = pg.display.Info()
+RES = WIDTH, HEIGHT = info.current_w, info.current_h
+# RES = WIDTH, HEIGHT = 1600, 900
 HALF_WIDTH = WIDTH // 2
 HALF_HEIGHT = HEIGHT // 2
 FPS = 60
